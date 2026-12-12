@@ -18,6 +18,6 @@ for j in "$@"; do
   git add "plugins/$n-$v.jar"
   msg="$msg $n $v,"
 done
-git commit -q -m "업데이트:${msg%,}"
-git push -q origin HEAD:main
+git -c user.name="${GIT_AUTHOR_NAME:-Claude}" -c user.email="${GIT_AUTHOR_EMAIL:-noreply@anthropic.com}" commit -q -m "업데이트:${msg%,}"
+git -c push.negotiate=true push -q origin HEAD:main
 echo "올림:${msg%,}"
