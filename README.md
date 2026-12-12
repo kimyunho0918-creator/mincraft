@@ -3,12 +3,12 @@
 `plugins/` 폴더의 jar 가 서버에 자동으로 들어갑니다.
 
 ## 서버에 처음 한 번만
-1. `plugins/AutoUpdate-1.0.0.jar` 를 받아 서버의 `plugins` 폴더에 넣고 서버를 켭니다.
+1. `plugins/AutoUpdate-*.jar` 를 받아 서버의 `plugins` 폴더에 넣고 서버를 켭니다.
 2. 끝. 저장소 주소는 이미 들어 있어요 (`plugins/AutoUpdate/config.yml` 의 `repo`).
 
 ## 그다음부터
-- 이 저장소의 `plugins/` 에 새 jar 가 올라오면, 서버가 5분 안에 알아채고 받아 둡니다.
-- 접속자가 없으면 10초 뒤, 있으면 5분 동안 채팅으로 알린 뒤 서버를 껐다 켭니다. 꺼지는 순간 옛 jar 를 지우고 새 jar 를 넣어요.
+- 이 저장소의 `plugins/` 에 새 jar 가 올라오면, 서버가 1분 안에 알아채고 받아 둡니다.
+- 접속자가 없으면 3초 뒤, 있으면 10초 동안 알린 뒤 서버를 껐다 켭니다. 꺼지는 순간 옛 jar 를 지우고 새 jar 를 넣어요.
 - 플러그인은 jar 안의 이름(plugin.yml 의 name)으로 맞춥니다. 파일 이름이 달라도 같은 플러그인이면 바꿔 끼워요.
 - 기록: `plugins/AutoUpdate/update-log.txt`
 
